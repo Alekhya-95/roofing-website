@@ -25,14 +25,14 @@
 
 <img src="images/logo.jpeg"
 alt="Rexon Logo"
-height="42"
+height="62"
 class="me-3">
 
 <div>
 
-<h4 class="mb-0 fw-bold text-white">
+<h2 class="mb-0 fw-bold text-white">
 REXON
-</h4>
+</h2>
 
 <small class="text-light">
 Roofing & Fabrication
@@ -221,12 +221,35 @@ Recent Projects
       </div>
 
       <div class="col-md-6">
-        <form>
-          <input type="text" class="form-control mb-3" placeholder="Your Name">
-          <input type="tel" class="form-control mb-3" placeholder="Phone Number">
-          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
-          <button class="btn btn-warning w-100">Send Message</button>
-        </form>
+        <form id="contactForm">
+
+  <input
+    id="name"
+    type="text"
+    class="form-control mb-3"
+    placeholder="Your Name"
+    required>
+
+  <input
+    id="phone"
+    type="tel"
+    class="form-control mb-3"
+    placeholder="Phone Number"
+    required>
+
+  <textarea
+    id="message"
+    class="form-control mb-3"
+    rows="4"
+    placeholder="Your Message"
+    required></textarea>
+
+  <button type="submit" class="btn btn-warning w-100">
+    <i class="fa-brands fa-whatsapp me-2"></i>
+    Send via WhatsApp
+  </button>
+
+</form>
       </div>
     </div>
   </div>
