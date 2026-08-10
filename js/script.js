@@ -11,7 +11,7 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
         return;
     }
 
-    const whatsappNumber = "919848483889"; // Replace with your client's WhatsApp number
+    const whatsappNumber = "918897365786";
 
     const text =
 `Hello REXON Roofing & Fabrication,
@@ -24,7 +24,7 @@ ${message}`;
 
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
 
-    window.open(url, "_blank");
+    window.location.href = url;
 
     document.getElementById("contactForm").reset();
 
